@@ -1,0 +1,25 @@
+/* Editor styling not expressible with Paragon utility classes.
+   Colors come from Paragon design tokens (light.css). */
+
+.editor-input {
+  height: 220px;
+  outline: none;
+}
+
+/* Matches the .p-3 padding of .editor-input */
+.editor-placeholder {
+  top: 1rem;
+  left: 1rem;
+  pointer-events: none;
+}
+
+/* .border-left is only 1px; quotes need a heavier accent bar */
+.editor-quote {
+  border-left: 0.25rem solid var(--pgn-color-light-500);
+}
+
+/* Lexical only underlines text when the theme provides a class for it,
+   and Paragon/Bootstrap 4 has no text-decoration utility */
+.editor-text-underline {
+  text-decoration: underline;
+}

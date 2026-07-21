@@ -1,7 +1,7 @@
 {
-  "name": "paragon-rich-text-editor",
+  "name": "@opencraft/paragon-rich-text-editor",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.0.1",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,16 +10,30 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7"
+    "@lexical/extension": "^0.48.0",
+    "@lexical/history": "^0.48.0",
+    "@lexical/react": "^0.48.0",
+    "@lexical/rich-text": "^0.48.0",
+    "@lexical/selection": "^0.48.0",
+    "@lexical/utils": "^0.48.0",
+    "@openedx/paragon": "^23.22.2",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "lexical": "^0.48.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.9.3"
   },
   "devDependencies": {
     "@types/node": "^24.13.2",
-    "@types/react": "^19.2.17",
-    "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.3",
     "oxlint": "^1.71.0",
-    "typescript": "~6.0.2",
     "vite": "^8.1.1"
+  },
+  "pnpm": {
+    "overrides": {
+      "@types/react": "^18.3.31",
+      "@types/react-dom": "^18.3.7"
+    }
   }
 }
