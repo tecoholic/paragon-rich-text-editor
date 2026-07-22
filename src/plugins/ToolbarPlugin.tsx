@@ -39,12 +39,11 @@ import {
   COMMAND_PRIORITY_LOW,
   FORMAT_ELEMENT_COMMAND,
   FORMAT_TEXT_COMMAND,
-  HISTORY_MERGE_TAG,
   type LexicalEditor,
   REDO_COMMAND,
   UNDO_COMMAND,
 } from 'lexical';
-import {useCallback, useEffect, useRef, useState} from 'react';
+import {useCallback, useEffect, useState} from 'react';
 
 const BLOCK_TYPES = [
   {label: 'Normal', value: 'paragraph'},
